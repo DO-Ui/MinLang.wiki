@@ -1,4 +1,5 @@
 Variables in Minlang can be either integers, booleans or strings and the code will automatically interpret the type of the variable.
+
 You declare variables in the following syntax:
 ```
 var_name=100; (Declaring integer)
