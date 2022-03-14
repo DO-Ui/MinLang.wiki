@@ -5,7 +5,8 @@
 - Nested while and if statements are supported (Somehow)
 - The language should be turing complete
 ## Syntax overview
-- Spaces should be ignored while newlines signify the end of a line
+- Spaces should not be used anywhere except for inside quotes `""`
+- Newlines signify the end of a line
 - Semicolons signify the end of every command and must be used between commands
 
 Example:
