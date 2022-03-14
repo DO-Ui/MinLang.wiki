@@ -11,6 +11,6 @@
 
 Example:
 ```
-{true==true}{var2=100;};
+{true==true}{var2=100;}; (Declared in an if statement)
 [var2]; (Still prints 100)
 ```
