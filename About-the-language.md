@@ -2,7 +2,7 @@
 - Minlang supports only integers, booleans and strings
 - Math can only be done with integers
 - Variables should be a-z with underscores '_' allowed (Technically you can use anything but I haven't tested it)
-- Nested while and if statements work partially although an if statement in a while loop skips all the code after the if (bug)
+- Nested while and if statements should work
 - The language should be turing complete
 ## Syntax overview
 - Spaces should not be used anywhere except for inside quotes `""`
