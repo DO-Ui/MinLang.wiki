@@ -30,9 +30,10 @@ var=true;
 {var==true}{[var];}; (Prints 1)
 ```
 
-You can also compare two string or boolean vars directly with `==` and you can compare two integer vars with `==`, `>` and `<`
+You can also compare two string or boolean vars directly with `==` and you can compare two integer vars with `==`, `>`, `<` and with the newest release `!=` 🥳
 ```
 var1=100;
 var2=200;
 {var1<var2}{["var2 is larger than var1"];};
+{var!=var2}{["var1 is not equal to var2"];};
 ```
